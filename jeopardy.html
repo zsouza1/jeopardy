@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Jeopardy!</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vina+Sans&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="overlay" id="overlay"></div>
+
+<div class="jeopardy-board">
+  
+
+  <!-- CATEGORY HEADERS -->
+  <div class="category">Christmas Movies?</div>
+  <div class="category">Reindeer Games</div>
+  <div class="category">Jess's Watchlist</div>
+  <div class="category">Christmas Carols</div>
+  <div class="category">Naughty & Nice</div>
+  <div class="category">It's all in a name</div>
+
+  <!-- $200 -->
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$200</div><div class="card-back" onclick="revealAnswer(event,this)">Bruce Willis and Alan Rickman star in this explosive action movie set on Christmas Eve.<div class="card-answer">Die Hard</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$200</div><div class="card-back" onclick="revealAnswer(event,this)">This reindeer is famous for his shiny nose.<div class="card-answer">Rudolph</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$200</div><div class="card-back" onclick="revealAnswer(event,this)">Cindy-Lou Who saves Christmas for Whoville in this holiday classic.<div class="card-answer">How the Grinch Stole Christmas</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$200</div><div class="card-back" onclick="revealAnswer(event,this)">One of only three coaches to win a Super Bowl and a college football national championship, this person spent 14 years as the head coach for the Seattle Seahawks.<div class="card-answer">Pete Carroll</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$200</div><div class="card-back" onclick="revealAnswer(event,this)">This grumpy green cave-dweller eventually returned the stolen gifts.<div class="card-answer">The Grinch</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$200</div><div class="card-back" onclick="revealAnswer(event,this)">This cheerful, naive and oversized human played by Will Ferrell was raised as an elf.<div class="card-answer">Buddy</div></div></div></div>
+
+  <!-- $400 -->
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$400</div><div class="card-back" onclick="revealAnswer(event,this)">This Spielberg-produced movie features a mischievous creature with three rules. No bright lights, don't get him wet and don't ever feed him after midnight.<div class="card-answer">Gremlins</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$400</div><div class="card-back" onclick="revealAnswer(event,this)">This winged cherub is the Roman god of desire and love<div class="card-answer">Cupid</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$400</div><div class="card-back" onclick="revealAnswer(event,this)">Vince Vaughn stars as Santa’s grumpy, underachieving brother in this 2007 comedy.<div class="card-answer">Fred Claus</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$400</div><div class="card-back" onclick="revealAnswer(event,this)">This famous MCU superhero goes by the alias, Captain Marvel.<div class="card-answer">Carol Danvers</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$400</div><div class="card-back" onclick="revealAnswer(event,this)">This miser is visited by three spirits & reforms overnight.<div class="card-answer">Ebenezer Scrooge</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$400</div><div class="card-back" onclick="revealAnswer(event,this)">This villan was exiled from Halloween Town, has a snake tongue and is a sheisty gambler<div class="card-answer">Oogie Boogie</div></div></div></div>
+
+  <!-- $600 -->
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$600</div><div class="card-back" onclick="revealAnswer(event,this)">Gotham City gets snowed in as the Dark Knight faces off against Catwoman and the Penguin in this wintry 1992 sequel set during the holiday season.<div class="card-answer">Batman Returns</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$600</div><div class="card-back" onclick="revealAnswer(event,this)">This word most commonly refers to a female fox, but also describes a seductive, fiery, or malicious woman.<div class="card-answer">Vixen</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$600</div><div class="card-back" onclick="revealAnswer(event,this)">Cameron Diaz and Kate Winslet swap homes in this film, discovering romance and a fresh outlook on life.<div class="card-answer">The Holiday</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$600</div><div class="card-back" onclick="revealAnswer(event,this)">This Carol was a Broadway legend who was best known for her role in Hello, Dolly! and her instantly recognizable voice.<div class="card-answer">Carol Channing</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$600</div><div class="card-back" onclick="revealAnswer(event,this)">Once a selfish prince, this cursed character must learn to find love before the last rose petal falls in order to break the spell in this classic Disney movie.<div class="card-answer">Beast</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$600</div><div class="card-back" onclick="revealAnswer(event,this)">Kevin McCallister encounters these robbers again in New York City after they escape from prison.<div class="card-answer">The Sticky Bandits</div></div></div></div>
+
+  <!-- $800 -->
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$800</div><div class="card-back" onclick="revealAnswer(event,this)">This stop-motion animated musical blurs the line between Halloween and Christmas as the Pumpkin King tries to take over Santa’s job.<div class="card-answer">Nightmare Before Christmas</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$800</div><div class="card-back" onclick="revealAnswer(event,this)">This is one party that one one wants to be invited to.<div class="card-answer">Donner</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$800</div><div class="card-back" onclick="revealAnswer(event,this)">Tim Allen magically becomes St. Nick in this 90s hit.<div class="card-answer">The Santa Claus</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$800</div><div class="card-back" onclick="revealAnswer(event,this)">This famous actress succeeded Lucille Ball as the "Queen of Comedy" with appearances in movies such as Mama's Family, Annie, and her own self-titled show.<div class="card-answer">Carol Burnett</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$800</div><div class="card-back" onclick="revealAnswer(event,this)">Initially seen as a mischievous troublemaker, this kid proves his cleverness and heart by defending his house from burglars at Christmas.<div class="card-answer">Kevin McCallister</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$800</div><div class="card-back" onclick="revealAnswer(event,this)">Santa's real name in the popular 1994 movie The Santa Claus starring Tim Allen<div class="card-answer">Scott Calvin</div></div></div></div>
+
+  <!-- $1000 -->
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$1000</div><div class="card-back" onclick="revealAnswer(event,this)">This 2005 Shane Black film stars Robert Downey Jr. as a thief-turned-actor and Val Kilmer as a private investigator named "Gay Perry" in this neo-noir comedy set during the holidays.<div class="card-answer">Kiss Kiss Bang Bang</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$1000</div><div class="card-back" onclick="revealAnswer(event,this)">Famous examples of these icy celestial bodies include Halley’s, Hale-Bopp, and Hyakutake.<div class="card-answer">Comet</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$1000</div><div class="card-back" onclick="revealAnswer(event,this)">In this holiday classic, a lovable boy finds the true meaning of Christmas with the help of a sad little tree.<div class="card-answer">Charlie Brown Christmas</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$1000</div><div class="card-back" onclick="revealAnswer(event,this)">Before her solo career, this artist co-wrote hits like “You’ve Got a Friend” and “(You Make Me Feel Like) A Natural Woman before releasing her own Grammy winning album <em>Tapestry.</em><div class="card-answer">Carol King</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$1000</div><div class="card-back" onclick="revealAnswer(event,this)">Though often antagonistic, this Hogwarts professor's actions were driven by love and sacrifice.<div class="card-answer">Severus Snape</div></div></div></div>
+  <div class="card" onclick="openCard(this)"><div class="card-inner"><div class="card-front">$1000</div><div class="card-back" onclick="revealAnswer(event,this)">This bully terrorizes Ralphie and his friends in A Christmas Story.<div class="card-answer">Scut Farcus</div></div></div></div>
+
+</div>
+
+
+
+<script src="script.js"></script>
+</body>
+</html>
